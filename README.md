@@ -6,10 +6,9 @@ Supports up to 24 teams, Single and Double Elimination formats, Best of 1 / 2 / 
 
 ---
 
-## Live Demo
+## Running Locally
 
-> Add your Vercel URL here once deployed  
-> Example: `https://tournament-bracket.vercel.app`
+No build step or server is required: download or clone the repository and open `index.html` directly in any modern browser.
 
 ---
 
